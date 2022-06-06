@@ -24,6 +24,10 @@ will produce 2 files from the above preview:
   - `ContentView.1.png` with yellow background
   - `ContentView.2.png` with green background
 
+|      Snapshot      |             Image             |
+|--------------------|-------------------------------|
+|`ContentView.1.png` | ![Hello world on yellow][cv1] |
+|`ContentView.2.png` | ![Hello world on green][cv2]  |
 
 ### Installation
 
@@ -51,11 +55,13 @@ will generate 4 snapshots:
 |        Snapshot        |    Image    |
 |------------------------|-------------|
 |`PopularityBadge.1.png` | ![80%][pb1] |
-|`PopularityBadge.2.png` | ![80%][pb2] |
-|`PopularityBadge.3.png` | ![80%][pb3] |
-|`PopularityBadge.4.png` | ![80%][pb4] |
+|`PopularityBadge.2.png` | ![10%][pb2] |
+|`PopularityBadge.3.png` | ![30%][pb3] |
+|`PopularityBadge.4.png` | ![50%][pb4] |
 
 [pb1]: https://github.com/paulz/ViewSnapshots/blob/main/AppTests/Snapshots/PopularityBadge.1.png?raw=true
 [pb2]: https://github.com/paulz/ViewSnapshots/blob/main/AppTests/Snapshots/PopularityBadge.2.png?raw=true
 [pb3]: https://github.com/paulz/ViewSnapshots/blob/main/AppTests/Snapshots/PopularityBadge.3.png?raw=true
 [pb4]: https://github.com/paulz/ViewSnapshots/blob/main/AppTests/Snapshots/PopularityBadge.4.png?raw=true
+[cv1]: https://github.com/paulz/ViewSnapshots/blob/main/AppTests/Snapshots/ContentView.1.png?raw=true
+[cv2]: https://github.com/paulz/ViewSnapshots/blob/main/AppTests/Snapshots/ContentView.2.png?raw=true
